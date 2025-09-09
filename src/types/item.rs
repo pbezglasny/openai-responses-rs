@@ -34,9 +34,6 @@ pub enum InputItem {
     /// Instructions given with the `Developer` or `System` role take precedence over instructions given with the `User` role.
     #[serde(rename = "message")]
     InputMessage(APIInputMessage),
-    /// An output message from the model.
-    #[serde(rename = "message")]
-    OutputMessage(OutputMessage),
     /// The results of a file search tool call.
     ///
     /// See the [file search guide](https://platform.openai.com/docs/guides/tools-file-search) for more information.
